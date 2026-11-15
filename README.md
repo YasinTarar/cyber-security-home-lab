@@ -1,61 +1,13 @@
-# Cyber Security Home Lab
+# My cyber security home lab
 
-## Overview
-This repository documents my cyber security home lab and practical learning journey.
+I use VirtualBox to run Kali Linux, Metasploitable 2, Ubuntu Server and Bitnami WordPress on my laptop. I started by checking which machines I could reach from Kali. Nmap showed me which services were listening, then I used Nessus Essentials to look for known vulnerabilities on Metasploitable 2.
 
-The purpose of this lab is to develop practical skills in:
-- Vulnerability assessment
-- Network enumeration
-- Linux usage
-- Service detection
-- Basic penetration testing
-- Security analysis
+## Ubuntu server project
 
----
+I wanted to know which services my Ubuntu server actually needed. Apache made sense while I was testing web traffic, but once that test was finished I could close port 80 and keep SSH available. I checked the change from a second VM and compared the Lynis reports before and after.
 
-## Lab Environment
+[Ubuntu server hardening, performance and Docker](projects/ubuntu/README.md)
 
-### Virtual Machines
-- Kali Linux
-- Metasploitable 2
-- Ubuntu Server
-- Bitnami WordPress
+## Other work
 
-### Tools Used
-- Nmap
-- Nessus Essentials
-- VirtualBox
-- Linux Terminal
-
----
-
-## Activities Completed
-
-### Network Enumeration
-Performed host discovery and service enumeration using Nmap.
-
-### Vulnerability Assessment
-Conducted vulnerability scans against Metasploitable 2 using Nessus Essentials.
-
-### Linux Practice
-Used Kali Linux terminal commands for scanning, connectivity testing and enumeration.
-
----
-
-## Key Skills Demonstrated
-- Linux fundamentals
-- Network scanning
-- Vulnerability analysis
-- Service detection
-- Virtual machine management
-- Security tooling
-- Basic web security concepts
-
----
-
-## Future Goals
-- Learn OWASP Top 10
-- Improve Python scripting
-- Learn C programming
-- Study CVEs and exploit analysis
-- Build more advanced security labs
+My [scan screenshots](screenshots/README.md) cover the original home lab. I also keep [notes on my web security tests](https://github.com/YasinTarar/owasp-top-10-notes). Next I want to use Python to automate some of the checks I repeat, and learn more about C and how reported vulnerabilities translate into exploits.
