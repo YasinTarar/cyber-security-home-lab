@@ -1,13 +1,53 @@
-# My cyber security home lab
+# Cyber Security Home Lab
 
-I use VirtualBox to run Kali Linux, Metasploitable 2, Ubuntu Server and Bitnami WordPress on my laptop. I started by checking which machines I could reach from Kali. Nmap showed me which services were listening, then I used Nessus Essentials to look for known vulnerabilities on Metasploitable 2.
+## Overview
+I built this home lab in VirtualBox to practise finding hosts, identifying services and investigating vulnerabilities.
 
-## Ubuntu server project
+I use the lab to practise:
+* Vulnerability assessment
+* Network enumeration
+* Linux usage
+* Service detection
+* Basic penetration testing
+* Security analysis
 
-I wanted to know which services my Ubuntu server actually needed. Apache made sense while I was testing web traffic, but once that test was finished I could close port 80 and keep SSH available. I checked the change from a second VM and compared the Lynis reports before and after.
+## Lab Environment
 
-[Ubuntu server hardening, performance and Docker](projects/ubuntu/README.md)
+### Virtual Machines
+* Kali Linux
+* Metasploitable 2
+* Ubuntu Server
+* Bitnami WordPress
 
-## Other work
+### Tools Used
+* Nmap
+* Nessus Essentials
+* VirtualBox
+* Linux Terminal
 
-My [scan screenshots](screenshots/README.md) cover the original home lab. I also keep [notes on my web security tests](https://github.com/YasinTarar/owasp-top-10-notes). Next I want to use Python to automate some of the checks I repeat, and learn more about C and how reported vulnerabilities translate into exploits.
+## Activities Completed
+
+### Network Enumeration
+I used Nmap to find hosts on my lab network and identify their services.
+
+### Vulnerability Assessment
+I scanned Metasploitable 2 with Nessus Essentials to see which vulnerabilities it reported.
+
+### Linux Practice
+I used the Kali terminal to test connectivity and run my scans.
+
+## Key Skills Demonstrated
+* Linux fundamentals
+* Network scanning
+* Vulnerability analysis
+* Service detection
+* Virtual machine management
+* Security tooling
+* Basic web security concepts
+
+## Future Goals
+* Learn OWASP Top 10
+* Improve Python scripting
+* Learn C programming
+* Study CVEs and exploit analysis
+* Build more advanced security labs
